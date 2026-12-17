@@ -8,7 +8,7 @@
     "tg": "src/index.ts"
   },
   "dependencies": {
-    "@scure/bip39": "^2.4.0",
+    "@scure/bip39": "^2.5.0",
     "commander": "^15.1.0",
     "typescript": "^7.0.2"
   },
